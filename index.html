@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Robert Gustavo — Estudante de Desenvolvimento de Software Multiplataforma na FATEC São José dos Campos.">
+    <title>Portfólio - Robert Gustavo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- ================= NAVEGAÇÃO ================= -->
+    <header class="topo" id="topo">
+        <nav class="nav container">
+            <a href="#sobre" class="logo">&lt;Robert<span>.dev</span>/&gt;</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre">Apresentação</a></li>
+                <li><a href="#curriculo">Currículo</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#academico">Acadêmicos</a></li>
+                <li><a href="#certificacoes">Certificações</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#contato" class="btn-nav">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ================= APRESENTAÇÃO (HERO) ================= -->
+        <section id="sobre" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-texto">
+                    <p class="saudacao" id="saudacao"></p>
+                    <h1>Olá, eu sou <span class="destaque">Robert Gustavo</span></h1>
+                    <p class="hero-nome-completo">Robert Gustavo Silva Marques</p>
+                    <p class="hero-cargo">Desenvolvedor Full Stack em formação</p>
+
+                    <p class="hero-bio">
+                        Tenho 24 anos e sou apaixonado por tecnologia. Busco sempre aplicar meus
+                        conhecimentos em soluções práticas e projetos reais, demonstrando minha
+                        evolução e capacidade técnica.
+                    </p>
+
+                    <div class="hero-acoes">
+                        <a href="#projetos" class="btn btn-primario">Ver projetos</a>
+                        <a href="#contato" class="btn btn-secundario">Entrar em contato</a>
+                    </div>
+
+                    <div class="hero-social">
+                        <a href="https://github.com/Robert-gus" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/robert-marques23/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+                        </a>
+                        <a href="mailto:robertgustavo.dev@gmail.com" aria-label="E-mail">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.24-8 5-8-5V6l8 5 8-5v2.24Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-foto">
+                    <div class="foto-moldura">
+                        <img src="./image/foto-camisa.png" alt="Foto de Robert Gustavo">
+                    </div>
+                    <div class="foto-badge badge-1"><span class="badge-ponto"></span> FATEC SJC</div>
+                    <div class="foto-badge badge-2"><span class="badge-ponto"></span> Full Stack</div>
+                </div>
+            </div>
+
+            <div class="container info-grid">
+                <div class="info-card revelar">
+                    <div class="info-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+                    <h3>Formação atual</h3>
+                    <p>Estudante de Desenvolvimento de Software Multiplataforma - FATEC São José dos Campos.</p>
+                </div>
+                <div class="info-card revelar">
+                    <div class="info-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                    <h3>Objetivos acadêmicos e profissionais</h3>
+                    <p>Desenvolvedor focado em atuar como Full Stack.</p>
+                </div>
+                <div class="info-card revelar">
+                    <div class="info-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></div>
+                    <h3>Áreas de interesse</h3>
+                    <div class="chips">
+                        <span class="chip">Desenvolvimento Web</span>
+                        <span class="chip">Análise de Dados</span>
+                        <span class="chip">Engenharia de Software</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="curriculo" class="secao">
+            <div class="container">
+                <div class="secao-titulo revelar">
+                    <span class="secao-tag">01. Currículo</span>
+                    <h2>Formação Acadêmica</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item revelar">
+                        <div class="timeline-ponto ativo"></div>
+                        <div class="timeline-conteudo">
+                            <span class="timeline-data">2025 - Presente</span>
+                            <h3>Desenvolvimento de Software Multiplataforma</h3>
+                            <p>Fatec São José dos Campos</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item revelar">
+                        <div class="timeline-ponto"></div>
+                        <div class="timeline-conteudo">
+                            <span class="timeline-data">2017 - 2019</span>
+                            <h3>Técnico em Mecânica</h3>
+                            <p>IFSP Campus São José dos Campos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subtitulo revelar">Tecnologias com que trabalho</h3>
+                <div class="stack-grid revelar">
+                    <span class="stack-item">Python</span>
+                    <span class="stack-item">Flask</span>
+                    <span class="stack-item">Pandas</span>
+                    <span class="stack-item">Java</span>
+                    <span class="stack-item">TypeScript</span>
+                    <span class="stack-item">Node.js</span>
+                    <span class="stack-item">Fastify</span>
+                    <span class="stack-item">Prisma</span>
+                    <span class="stack-item">MySQL</span>
+                    <span class="stack-item">Docker</span>
+                    <span class="stack-item">HTML</span>
+                    <span class="stack-item">CSS</span>
+                    <span class="stack-item">JavaScript</span>
+                    <span class="stack-item">Git &amp; GitHub</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="secao secao-alt">
+            <div class="container">
+                <div class="secao-titulo revelar">
+                    <span class="secao-tag">02. Projetos</span>
+                    <h2>Projetos Desenvolvidos</h2>
+                    <p class="secao-sub">Projetos reais desenvolvidos na FATEC em parceria com empresas e órgãos públicos. Do mais recente ao mais antigo. Clique em "Ver mais" para os detalhes e na imagem para ampliar.</p>
+                </div>
+                <div class="carrossel revelar">
+                    <div class="carrossel-trilha" tabindex="0" aria-label="Projetos desenvolvidos (use as setas para navegar)">
+
+                        <!-- ===== PROJETO 3 ===== -->
+                        <article class="projeto-card">
+                        <div class="projeto-imagem"
+                             data-titulo="Plataforma de Gestão e Gamificação de Motoristas"
+                             data-imagens="./image/projetos/projeto3-capa.png, ./image/projetos/projeto3-2.png, ./image/projetos/projeto3-3.png">
+                            <img src="./image/projetos/projeto3-capa.png" alt="Tela do sistema de gerenciamento de normas técnicas" loading="lazy">
+                            <div class="imagem-placeholder"><span>&lt;/&gt;</span></div>
+                            <span class="projeto-periodo">2026-2</span>
+                            <span class="projeto-ampliar"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span class="ampliar-texto">Ver imagens</span></span>
+                        </div>
+
+                        <div class="projeto-corpo">
+                            <span class="projeto-semestre">Primeiro Semestre - 2026-1</span>
+                            <h3>Plataforma de Gestão e Gamificação de Motoristas</h3>
+                            <p class="projeto-parceiro"><strong>Empresa Parceira:</strong> Akaer - Claudio</p>
+
+                            <div class="chips">
+                                <span class="chip">TypeScript</span>
+                                <span class="chip">React</span>
+                                <span class="chip">Node.js</span>
+                                <span class="chip">Spring Boot</span>
+                                <span class="chip">Java</span>
+                                <span class="chip">Docker</span>
+                                <span class="chip">HTML/CSS/JS</span>
+                            </div>
+
+                            <div class="projeto-bloco projeto-problema">
+                                <h4>Problema</h4>
+                                <p>A falta de um sistema eficiente para gestão e gamificação de motoristas resulta em processos manuais e demorados, dificultando o acompanhamento do desempenho e a motivação dos condutores.</p>
+                            </div>
+                            <div class="projeto-detalhes" id="detalhes-projeto3">
+                            <div class="projeto-detalhes-interno">
+                            <div class="projeto-bloco projeto-solucao">
+                                <h4>Solução</h4>
+                                <p>A solução proposta consiste no desenvolvimento de uma plataforma digital que permita o gerenciamento eficaz dos motoristas, com recursos de gamificação para incentivar o desempenho e a produtividade. A plataforma oferecerá funcionalidades de rastreabilidade, análise de desempenho e recompensas baseadas em metas alcançadas.</p>
+                            </div>
+
+                            <div class="abas">
+                                <div class="abas-botoes" role="tablist">
+                                    <button class="aba-btn ativa" data-aba="tec">Tecnologias</button>
+                                    <button class="aba-btn" data-aba="contrib">Contribuições</button>
+                                    <button class="aba-btn" data-aba="hard">Hard Skills</button>
+                                    <button class="aba-btn" data-aba="soft">Soft Skills</button>
+                                </div>
+
+                                <div class="aba-painel ativa" data-painel="tec">
+                                    <ul>
+                                        <li><strong>Docker:</strong> Utilizado na construção da API REST no back-end.</li>
+                                        <li><strong>Spring Boot:</strong> Adotado como framework web principal no back-end para o roteamento e a construção rápida e de alta performance da API.</li>
+                                        <li><strong>Java:</strong> Utilizado como linguagem de programação no back-end.</li>
+                                        <li><strong>React:</strong> Utilizado no front-end para criar uma interface de usuário dinâmica e responsiva.</li>
+                                    </ul>
+                                </div>
+                                <div class="aba-painel" data-painel="contrib">
+                                    <p>Neste projeto, atuei como Desenvolvedor. Fui responsável por implementar o sistema de gestão de usuarios tanto no back-end quanto no front-end e os cards de custo operacional.</p>
+                                </div>
+                                <div class="aba-painel" data-painel="hard">
+                                    <ul class="skills-lista">
+                                        <li><span>Docker</span><span class="nivel nivel-1">Faço com ajuda</span></li>
+                                        <li><span>Spring Boot</span><span class="nivel nivel-2">Faço com autonomia</span></li>
+                                        <li><span>Java</span><span class="nivel nivel-2">Faço com autonomia</span></li>
+                                        <li><span>React</span><span class="nivel nivel-2">Faço com autonomia</span></li>
+                                        <li><span>HTML/CSS</span><span class="nivel nivel-3">Consigo ensinar</span></li>
+                                    </ul>
+                                </div>
+                                <div class="aba-painel" data-painel="soft">
+                                    <p><strong>Comunicação:</strong> Durante a Sprint 2, utilizei minha comunicação para explicar ao time as limitações da equipe e propus a mudança para uma estrutura mais acolhedora e colaborativa.</p>
+                                </div>
+                            </div>
+
+                            </div>
+                            </div>
+
+                            <div class="projeto-rodape">
+                                <button class="btn btn-secundario btn-pequeno ver-mais" aria-expanded="false" aria-controls="detalhes-projeto3"><span>Ver mais</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+                                <a href="https://github.com/Janosys-Log" target="_blank" rel="noopener" class="btn btn-primario btn-pequeno">
+                                    <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                        <!-- ===== PROJETO 2 ===== -->
+                        <article class="projeto-card">
+                        <div class="projeto-imagem"
+                             data-titulo="Gestão de Normas Técnicas"
+                             data-imagens="./image/projetos/projeto2-capa.png, ./image/projetos/projeto2-2.png, ./image/projetos/projeto2-3.png">
+                            <img src="./image/projetos/projeto2-capa.png" alt="Tela do sistema de gerenciamento de normas técnicas" loading="lazy">
+                            <div class="imagem-placeholder"><span>&lt;/&gt;</span></div>
+                            <span class="projeto-periodo">2026-1</span>
+                            <span class="projeto-ampliar"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span class="ampliar-texto">Ver imagens</span></span>
+                        </div>
+
+                        <div class="projeto-corpo">
+                            <span class="projeto-semestre">Primeiro Semestre - 2026-1</span>
+                            <h3>Sistema de Gerenciamento de Normas Técnicas</h3>
+                            <p class="projeto-parceiro"><strong>Empresa Parceira:</strong> Akaer - Claudio</p>
+
+                            <div class="chips">
+                                <span class="chip">TypeScript</span>
+                                <span class="chip">Node.js</span>
+                                <span class="chip">Fastify</span>
+                                <span class="chip">Prisma</span>
+                                <span class="chip">Docker</span>
+                                <span class="chip">HTML/CSS/JS</span>
+                            </div>
+
+                            <div class="projeto-bloco projeto-problema">
+                                <h4>Problema</h4>
+                                <p>Nosso cliente utiliza uma grande quantidade de normas técnicas em suas atividades de engenharia, que são fundamentais para garantir conformidade e qualidade nos projetos. No entanto, a busca e identificação das normas aplicáveis ainda é um processo demorado e pouco estruturado, dificultando o acesso rápido às informações necessárias e impactando a eficiência das atividades técnicas.</p>
+                            </div>
+                            <div class="projeto-detalhes" id="detalhes-projeto2">
+                            <div class="projeto-detalhes-interno">
+                            <div class="projeto-bloco projeto-solucao">
+                                <h4>Solução</h4>
+                                <p>A solução proposta consiste no desenvolvimento de um sistema para gerenciamento de normas técnicas, permitindo organizar, registrar e consultar normas de forma estruturada. A plataforma oferecerá recursos de busca, classificação e rastreabilidade das informações, facilitando o acesso às normas aplicáveis e tornando o processo mais ágil e eficiente.</p>
+                            </div>
+
+                            <div class="abas">
+                                <div class="abas-botoes" role="tablist">
+                                    <button class="aba-btn ativa" data-aba="tec">Tecnologias</button>
+                                    <button class="aba-btn" data-aba="contrib">Contribuições</button>
+                                    <button class="aba-btn" data-aba="hard">Hard Skills</button>
+                                    <button class="aba-btn" data-aba="soft">Soft Skills</button>
+                                </div>
+
+                                <div class="aba-painel ativa" data-painel="tec">
+                                    <ul>
+                                        <li><strong>Docker:</strong> Utilizado na construção da API REST no back-end.</li>
+                                        <li><strong>Fastify:</strong> Adotado como framework web principal no back-end para o roteamento e a construção rápida e de alta performance da API.</li>
+                                        <li><strong>Prisma:</strong> Utilizado no back-end para realizar a modelagem das tabelas, gerenciar as migrações e facilitar as consultas ao banco de dados.</li>
+                                        <li><strong>HTML/CSS/JS:</strong> Utilizados na interface de usuário (front-end).</li>
+                                        <li><strong>TypeScript:</strong> Utilizado para adicionar tipagem estática ao código JavaScript, garantindo maior segurança e previsibilidade tanto no back-end quanto no front-end.</li>
+                                        <li><strong>Node:</strong> Utilizado como ambiente de execução (runtime) no back-end para rodar a aplicação e sustentar a API REST.</li>
+                                    </ul>
+                                </div>
+                                <div class="aba-painel" data-painel="contrib">
+                                    <p>Neste projeto, atuei como Desenvolvedor. Fui responsável por implementar as rotas de autenticação no back-end.</p>
+                                </div>
+                                <div class="aba-painel" data-painel="hard">
+                                    <ul class="skills-lista">
+                                        <li><span>Docker</span><span class="nivel nivel-1">Faço com ajuda</span></li>
+                                        <li><span>Fastify</span><span class="nivel nivel-2">Faço com autonomia</span></li>
+                                        <li><span>Prisma</span><span class="nivel nivel-2">Faço com autonomia</span></li>
+                                        <li><span>TypeScript</span><span class="nivel nivel-1">Faço com ajuda</span></li>
+                                        <li><span>HTML/CSS</span><span class="nivel nivel-3">Consigo ensinar</span></li>
+                                    </ul>
+                                </div>
+                                <div class="aba-painel" data-painel="soft">
+                                    <p><strong>Comunicação:</strong> Durante a Sprint 2, utilizei minha comunicação para explicar ao time as limitações da equipe e propus a mudança para uma estrutura mais acolhedora e colaborativa.</p>
+                                </div>
+                            </div>
+
+                            </div>
+                            </div>
+
+                            <div class="projeto-rodape">
+                                <button class="btn btn-secundario btn-pequeno ver-mais" aria-expanded="false" aria-controls="detalhes-projeto2"><span>Ver mais</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+                                <a href="https://github.com/KoiTech-Aero" target="_blank" rel="noopener" class="btn btn-primario btn-pequeno">
+                                    <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                        <!-- ===== PROJETO 1 ===== -->
+                        <article class="projeto-card">
+                        <div class="projeto-imagem"
+                             data-titulo="Gestão de Projetos Urbanos"
+                             data-imagens="./image/projetos/projeto1-capa.png, ./image/projetos/projeto1-2.png, ./image/projetos/projeto1-3.png">
+                            <img src="./image/projetos/projeto1-capa.png" alt="Tela do sistema de gestão de projetos urbanos" loading="lazy">
+                            <div class="imagem-placeholder"><span>&lt;/&gt;</span></div>
+                            <span class="projeto-periodo">2025-2</span>
+                            <span class="projeto-ampliar"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span class="ampliar-texto">Ver imagens</span></span>
+                        </div>
+
+                        <div class="projeto-corpo">
+                            <span class="projeto-semestre">Primeiro Semestre - 2025-2</span>
+                            <h3>Sistema de Gestão de Projetos Urbanos</h3>
+                            <p class="projeto-parceiro"><strong>Professor Orientador:</strong> Prefeitura de São José dos Campos</p>
+
+                            <div class="chips">
+                                <span class="chip">Python</span>
+                                <span class="chip">Flask</span>
+                                <span class="chip">Pandas</span>
+                                <span class="chip">MySQL</span>
+                                <span class="chip">HTML/CSS/JS</span>
+                            </div>
+
+                            <div class="projeto-bloco projeto-problema">
+                                <h4>Problema</h4>
+                                <p>Secretario de desenvolvimento urbano de São José dos Campos precisava de um sistema para melhor visualização e gestão de projetos urbanos.</p>
+                            </div>
+                            <div class="projeto-detalhes" id="detalhes-projeto1">
+                            <div class="projeto-detalhes-interno">
+                            <div class="projeto-bloco projeto-solucao">
+                                <h4>Solução</h4>
+                                <p>Criamos um sistema Web integrado com dados do IBGE que permite a visualização e gestão eficiente dos projetos urbanos.</p>
+                            </div>
+
+                            <div class="abas">
+                                <div class="abas-botoes" role="tablist">
+                                    <button class="aba-btn ativa" data-aba="tec">Tecnologias</button>
+                                    <button class="aba-btn" data-aba="contrib">Contribuições</button>
+                                    <button class="aba-btn" data-aba="hard">Hard Skills</button>
+                                    <button class="aba-btn" data-aba="soft">Soft Skills</button>
+                                </div>
+
+                                <div class="aba-painel ativa" data-painel="tec">
+                                    <ul>
+                                        <li><strong>Python (Flask):</strong> Utilizado na construção da API REST no back-end.</li>
+                                        <li><strong>MySQL:</strong> Utilizado para o armazenamento relacional de dados de usuários.</li>
+                                        <li><strong>HTML/CSS/JS:</strong> Utilizados na interface de usuário (front-end).</li>
+                                    </ul>
+                                </div>
+                                <div class="aba-painel" data-painel="contrib">
+                                    <p>Neste projeto, atuei como Desenvolvedor. Fui responsável por implementar os gráficos no back-end usando Pandas no Python.</p>
+                                </div>
+                                <div class="aba-painel" data-painel="hard">
+                                    <ul class="skills-lista">
+                                        <li><span>Python</span><span class="nivel nivel-2">Faço com autonomia</span></li>
+                                        <li><span>Pandas</span><span class="nivel nivel-1">Faço com ajuda</span></li>
+                                        <li><span>HTML/CSS</span><span class="nivel nivel-3">Consigo ensinar</span></li>
+                                    </ul>
+                                </div>
+                                <div class="aba-painel" data-painel="soft">
+                                    <p><strong>Resolução Lógica de Problemas:</strong> Ao estruturar a API, identifiquei que o volume e as inconsistências dos dados brutos (como as planilhas do IBGE) poderiam sobrecarregar o sistema. Analisei o fluxo de dados logicamente e implementei rotinas de tratamento utilizando Pandas no back-end, garantindo a integridade das informações e otimizando o tempo de resposta da aplicação.</p>
+                                </div>
+                            </div>
+
+                            </div>
+                            </div>
+
+                            <div class="projeto-rodape">
+                                <button class="btn btn-secundario btn-pequeno ver-mais" aria-expanded="false" aria-controls="detalhes-projeto1"><span>Ver mais</span><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+                                <a href="https://github.com/koitech-API" target="_blank" rel="noopener" class="btn btn-primario btn-pequeno">
+                                    <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    </div>
+
+                    <div class="carrossel-controles">
+                        <button class="carrossel-btn carrossel-anterior" aria-label="Projetos mais recentes">
+                            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        </button>
+                        <div class="carrossel-pontos"></div>
+                        <button class="carrossel-btn carrossel-proximo" aria-label="Projetos mais antigos">
+                            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="academico" class="secao">
+            <div class="container">
+                <div class="secao-titulo revelar">
+                    <span class="secao-tag">03. Acadêmico</span>
+                    <h2>Trabalhos Acadêmicos</h2>
+                </div>
+
+                <div class="lista-cards">
+                    <div class="mini-card revelar">
+                        <div class="mini-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg></div>
+                        <div>
+                            <h3>TCC Carneiro hidraulico</h3>
+                            <p>Carneiro hidraulico - IFSP - SJC</p>
+                        </div>
+                        <span class="mini-ano">2019</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificacoes" class="secao secao-alt">
+            <div class="container">
+                <div class="secao-titulo revelar">
+                    <span class="secao-tag">04. Certificações</span>
+                    <h2>Certificações</h2>
+                </div>
+
+                <div class="cert-grid">
+                    <a class="cert-card revelar" href="./Pdfs/git.pdf" target="_blank" rel="noopener">
+                        <div class="cert-topo"><span class="cert-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 9v6"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span><span class="cert-ano">2024</span></div>
+                        <h3>Git e GitHub</h3>
+                        <p class="cert-org">ALURA</p>
+                        <span class="cert-link">Ver Certificado →</span>
+                    </a>
+
+                    <a class="cert-card revelar" href="./Pdfs/HTML-CSS.pdf" target="_blank" rel="noopener">
+                        <div class="cert-topo"><span class="cert-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><span class="cert-ano">2023</span></div>
+                        <h3>HTML/CSS</h3>
+                        <p class="cert-org">ALURA</p>
+                        <span class="cert-link">Ver Certificado →</span>
+                    </a>
+
+                    <a class="cert-card revelar" href="./Pdfs/AOC.pdf" target="_blank" rel="noopener">
+                        <div class="cert-topo"><span class="cert-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span><span class="cert-ano">2023</span></div>
+                        <h3>Arquitetura de computadores: por trás de como seu programa funciona</h3>
+                        <p class="cert-org">ALURA · 8h</p>
+                        <span class="cert-link">Ver Certificado →</span>
+                    </a>
+
+                    <a class="cert-card revelar" href="./Pdfs/Java.pdf" target="_blank" rel="noopener">
+                        <div class="cert-topo"><span class="cert-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z"/><path d="M6 1v3M10 1v3M14 1v3"/></svg></span><span class="cert-ano">2022</span></div>
+                        <h3>Java OO: entendendo a Orientação a Objetos</h3>
+                        <p class="cert-org">ALURA · 8h</p>
+                        <span class="cert-link">Ver Certificado →</span>
+                    </a>
+
+                    <a class="cert-card revelar" href="./Pdfs/Modelagem.pdf" target="_blank" rel="noopener">
+                        <div class="cert-topo"><span class="cert-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></span><span class="cert-ano">2022</span></div>
+                        <h3>Modelagem de banco de dados: entidades, relacionamentos e atributos</h3>
+                        <p class="cert-org">ALURA · 8h</p>
+                        <span class="cert-link">Ver Certificado →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="eventos" class="secao">
+            <div class="container">
+                <div class="secao-titulo revelar">
+                    <span class="secao-tag">05. Eventos</span>
+                    <h2>Atividades Extracurriculares</h2>
+                </div>
+
+                <div class="lista-cards">
+                    <div class="mini-card revelar">
+                        <div class="mini-icone"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-4 0v5"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></div>
+                        <div>
+                            <h3>Aula de Linguagem de sinais</h3>
+                            <p>IFSP</p>
+                        </div>
+                        <span class="mini-ano">2019</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato" class="rodape">
+        <div class="container">
+            <div class="contato-box revelar">
+                <h2>Contato Profissional</h2>
+                <p>Vamos conversar? Estou aberto a oportunidades e novos projetos.</p>
+                <div class="contato-links">
+                    <a href="https://github.com/Robert-gus" target="_blank" rel="noopener" class="contato-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/robert-marques23/" target="_blank" rel="noopener" class="contato-item">
+                        <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:robertgustavo.dev@gmail.com" class="contato-item">
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.24-8 5-8-5V6l8 5 8-5v2.24Z"/></svg>
+                        <span>robertgustavo.dev@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Robert Gustavo. Desenvolvido para fins acadêmicos.</p>
+        </div>
+    </footer>
+
+    <a href="#sobre" class="voltar-topo" id="voltarTopo" aria-label="Voltar ao topo">↑</a>
+
+    <!-- Lightbox (galeria de imagens dos projetos) -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lb-fechar" id="lbFechar" aria-label="Fechar">×</button>
+        <button class="lb-nav lb-anterior" id="lbAnterior" aria-label="Imagem anterior">‹</button>
+        <figure>
+            <img id="lbImagem" src="" alt="">
+            <figcaption id="lbLegenda"></figcaption>
+        </figure>
+        <button class="lb-nav lb-proxima" id="lbProxima" aria-label="Próxima imagem">›</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
