@@ -1459,3 +1459,113 @@ svg.icone {
         --gap-carrossel: 16px;
     }
 }
+
+/* =========================================================
+   SOFT SKILLS NOS CARDS DE PROJETO
+   ========================================================= */
+.chip-soft {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    background: rgba(129, 140, 248, 0.12);
+    color: var(--secundaria);
+    border-color: rgba(129, 140, 248, 0.3);
+}
+
+/* Resumo no card fechado: sempre 1 linha para manter os cards iguais */
+.soft-resumo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 30px;
+    overflow: hidden;
+    margin: -8px 0 20px;
+}
+
+.soft-resumo-rotulo {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--texto-suave);
+    white-space: nowrap;
+}
+
+.soft-resumo .chip {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.projeto-card.expandido .soft-resumo {
+    height: auto;
+    flex-wrap: wrap;
+}
+
+/* Bloco detalhado (aparece no "Ver mais") */
+.softskills {
+    margin-top: 22px;
+    padding: 18px;
+    border-radius: 14px;
+    background: rgba(129, 140, 248, 0.06);
+    border: 1px solid rgba(129, 140, 248, 0.2);
+}
+
+.softskills-titulo {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--secundaria);
+    margin-bottom: 14px;
+}
+
+.softskill-item + .softskill-item {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px dashed rgba(129, 140, 248, 0.25);
+}
+
+.softskill-nome {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--titulo);
+    margin-bottom: 10px;
+}
+
+.softskill-parte {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 12px;
+}
+
+.softskill-parte:last-child {
+    margin-bottom: 0;
+}
+
+.softskill-parte::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--secundaria);
+}
+
+.softskill-parte + .softskill-parte::before {
+    background: var(--primaria);
+}
+
+.softskill-parte h5 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--texto-suave);
+    margin-bottom: 2px;
+}
+
+.softskill-parte p {
+    font-size: 0.9rem;
+    color: var(--texto);
+}
